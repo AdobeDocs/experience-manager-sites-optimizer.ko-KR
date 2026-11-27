@@ -250,7 +250,7 @@ Sites Optimizer은 티켓을 만들고 &quot;Jira ticket created&quot;를 보여
    ![이미지 하나가 선택되어 있고 티켓 만들기 작업을 사용할 수 있는 대체 텍스트 기회가 없습니다](./assets/jira-integration/alt-text-select-issue.png){align="center"}
 
 1. **티켓 만들기**&#x200B;를 선택합니다.
-1. **Jira 티켓 만들기** 대화 상자에서 `[ASO] Missing alt text – found on https://www.adobe.com/products/photoshop/generative-fill.html`과(와) 같이 미리 채워진 **티켓 이름**&#x200B;을(를) 유지하거나 편집하십시오.
+1. **Jira 티켓 만들기** 대화 상자에서 `[ASO] Missing alt text – found on https://www.adobe.com/kr/products/photoshop/generative-fill.html`과(와) 같이 미리 채워진 **티켓 이름**&#x200B;을(를) 유지하거나 편집하십시오.
 1. **문제 이름** 및 **문제 설명**&#x200B;을 검토하십시오. 설명에 **페이지 URL**, **이미지 URL** 및 **제안된 대체 텍스트**&#x200B;가 나열됩니다.
 
    ![티켓 이름, 프로젝트, 문제 유형 및 하나의 문제 블록을 표시하는 대체 텍스트가 없는 경우 Jira 티켓 대화 상자를 만듭니다](./assets/jira-integration/alt-text-dialog.png){align="center"}
@@ -261,15 +261,15 @@ Jira 티켓에는 영향을 받는 페이지와 문제가 나열됩니다.
 
 ```markdown
 **Affected pages:**
-- https://www.adobe.com/products/photoshop/generative-fill.html
+- https://www.adobe.com/kr/products/photoshop/generative-fill.html
 
 ---
 
-**[ASO] Missing alt text – found on https://www.adobe.com/products/photoshop/generative-fill.html**
+**[ASO] Missing alt text – found on https://www.adobe.com/kr/products/photoshop/generative-fill.html**
 
-**Page URL:** https://www.adobe.com/products/photoshop/generative-fill.html
+**Page URL:** https://www.adobe.com/kr/products/photoshop/generative-fill.html
 
-**Image URL:** https://www.adobe.com/cc-shared/fragments/products/photoshop/generative-fill/personalization/media_1986ceaab1420f3df0c4ff92b962e01bd402c0d53.jpg?width=750&format=jpg&optimize=medium
+**Image URL:** https://www.adobe.com/kr/cc-shared/fragments/products/photoshop/generative-fill/personalization/media_1986ceaab1420f3df0c4ff92b962e01bd402c0d53.jpg?width=750&format=jpg&optimize=medium
 
 **Suggested alt text:** Photoshop Generate Similar displays three variations of a red-and-green tomato on a plate.
 ```
@@ -303,7 +303,7 @@ Sites Optimizer은 티켓 1개를 만듭니다. 이 목록에는 참조 페이�
 
 **Broken target URL:** https://www.adobe.com/support/flash/how/subjects/jpdemo/
 
-**Suggested redirect:** https://www.adobe.com/support/flash/
+**Suggested redirect:** https://www.adobe.com/kr/support/flash/
 
 ---
 
@@ -311,7 +311,7 @@ Sites Optimizer은 티켓 1개를 만듭니다. 이 목록에는 참조 페이�
 
 **Broken target URL:** https://www.adobe.com/shockwave/download/download.cgi?P1_Prod_Version=ShockwaveFlash&P5_Language=English
 
-**Suggested redirect:** https://www.adobe.com/shockwave/download/
+**Suggested redirect:** https://www.adobe.com/kr/shockwave/download/
 ```
 
 ![참조 페이지와 각 백링크에 대한 섹션을 표시하는 끊어진 두 개의 백링크에서 만든 Jira 티켓](./assets/jira-integration/broken-backlinks-jira-ticket.png){align="center"}
