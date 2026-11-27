@@ -2,10 +2,10 @@
 user-guide-title: Adobe Experience Manager Sites Optimizer
 breadcrumb-title: AEM Sites Optimizer
 user-guide-description: 랜딩 페이지에 표시될 사용 안내서에 대한 설명입니다.
-source-git-commit: 7c362d99632758d1aba0af2bdccaa75c48abd2ec
+source-git-commit: bde4b829ceb9c97cb6510c2efc0fa2d322135d21
 workflow-type: tm+mt
-source-wordcount: '143'
-ht-degree: 93%
+source-wordcount: '145'
+ht-degree: 91%
 ---
 
 # Adobe Experience Manager Sites Optimizer {#content}
@@ -67,4 +67,5 @@ ht-degree: 93%
           + [본문 크기](/help/documentation/preflight/opportunities/seo/body-size.md)
           + [Lorem ipsum](/help/documentation/preflight/opportunities/seo/lorem-ipsum.md)
   + [설정](/help/documentation/settings.md)
+  + [Jira 통합](/help/documentation/jira-integration-guide.md)
   + [릴리스 정보](/help/documentation/release-notes.md)
