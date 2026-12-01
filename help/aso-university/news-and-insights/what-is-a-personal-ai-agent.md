@@ -1,12 +1,12 @@
 ---
 title: 개인 AI 에이전트란 무엇입니까?
-description: 개인 AI 에이전트가 무엇인지, 챗봇과 어떻게 다른지, 사람들이 작업을 완료하는 데 어떻게 도움을 줄 수 있는지 알아봅니다.
+description: 개인 AI 에이전트가 무엇인지, 챗봇과 어떻게 다른지, 사람들이 작업을 완료할 수 있도록 어떻게 도울 수 있는지 설명합니다.
 role: Admin, Leader, User
 level: Beginner
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
 source-wordcount: '117'
 ht-degree: 2%
@@ -24,7 +24,7 @@ ht-degree: 2%
 
 ## 학습 내용
 
-* 개인 AI 에이전트가 무엇인지, 챗봇과 어떻게 다른지, 사람들이 작업을 완료하는 데 어떻게 도움을 줄 수 있는지 알아봅니다.
+* 개인 AI 에이전트가 무엇인지, 챗봇과 어떻게 다른지, 사람들이 작업을 완료할 수 있도록 어떻게 도울 수 있는지 설명합니다.
 
 ![비디오 준비 중: Personal AI 에이전트란 무엇입니까?](../assets/coming-soon.png)
 
