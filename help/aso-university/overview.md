@@ -1,9 +1,9 @@
 ---
 title: Adobe Sites Optimizer 대학교
 description: Sites Optimizer University를 통해 웹 사이트 최적화 및 SEO 핵심 사항과 Adobe Experience Manager Sites Optimizer 기회에 대한 조치 방법을 알아보십시오.
-source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
+source-git-commit: 8423651f28742ea9a9e0d70901e7c47d50a1acc2
 workflow-type: tm+mt
-source-wordcount: '391'
+source-wordcount: '379'
 ht-degree: 3%
 ---
 
@@ -25,7 +25,7 @@ Sites Optimizer 기회를 이해하고 제품을 자신 있게 사용할 수 있
 
 개인 AI 에이전트란 무엇입니까?
 
-**준비 중입니다.** 개인 AI 에이전트가 무엇인지, 챗봇과 어떻게 다른지, 사람들이 작업을 완료할 수 있도록 어떻게 도울 수 있는지 설명합니다.
+개인 AI 에이전트가 무엇인지, 챗봇과 어떻게 다른지, 사람들이 작업을 완료할 수 있도록 어떻게 도울 수 있는지 설명합니다.
 
 [곧 출시 예정](news-and-insights/what-is-a-personal-ai-agent.md)
 :::
@@ -41,7 +41,7 @@ Sites Optimizer 기회를 이해하고 제품을 자신 있게 사용할 수 있
 
 Source의 자동 수정: 최적화 검토 및 적용
 
-**준비 중입니다.** 소스에서의 수정이 의미하는 바를 설명하고 지원되는 영업 기회에 대한 검토 및 적용 프로세스를 시연합니다.
+소스에서의 수정이 의미하는 바를 설명하고 지원되는 영업 기회에 대한 검토 및 적용 프로세스를 시연합니다.
 
 [곧 출시 예정](aso-in-action/autofix-at-source-review-and-apply-your-optimizations.md)
 :::
@@ -50,7 +50,7 @@ Source의 자동 수정: 최적화 검토 및 적용
 
 끊어진 내부 링크: 탐색 문제 찾기 및 수정
 
-**준비 중입니다.** 끊어진 내부 링크가 탐색에 미치는 영향을 설명하고 Adobe Sites Optimizer에서 이를 검토하고 처리하는 방법을 보여 줍니다.
+끊어진 내부 링크가 탐색에 미치는 영향을 설명하고 Adobe Sites Optimizer에서 이를 검토하고 처리하는 방법을 보여 줍니다.
 
 [곧 출시 예정](aso-in-action/broken-internal-links-find-and-fix-navigation-issues.md)
 :::
@@ -59,7 +59,7 @@ Source의 자동 수정: 최적화 검토 및 적용
 
 끊어진 백링크: 손실된 연결 검토 및 해결
 
-**준비 중입니다.** 끊어진 백링크, 중요한 이유 및 Adobe Sites Optimizer에서 권장하는 작업을 검토하는 방법을 설명합니다.
+끊어진 백링크, 중요한 이유 및 Adobe Sites Optimizer에서 권장하는 작업을 검토하는 방법을 설명합니다.
 
 [곧 출시 예정](aso-in-action/broken-backlinks-review-and-address-lost-connections.md)
 :::
@@ -68,7 +68,7 @@ Source의 자동 수정: 최적화 검토 및 적용
 
 이미지 대체 텍스트: 설명 검토 및 개선
 
-**준비 중입니다.** 대체 텍스트의 목적을 설명하고 보다 유용한 이미지 설명을 위해 제안을 검토하는 방법을 보여 줍니다.
+대체 텍스트의 목적을 설명하고 보다 유용한 이미지 설명을 위해 제안을 검토하는 방법을 보여 줍니다.
 
 [곧 출시 예정](aso-in-action/image-alt-text-review-and-improve-your-descriptions.md)
 :::
@@ -86,7 +86,7 @@ H1 제목과 메타 태그의 역할을 설명한 다음 Adobe Sites Optimizer�
 
 콘텐츠 새로 고침: 콘텐츠를 검토하고 새로 고칩니다.
 
-**준비 중입니다.** 콘텐츠가 오래된 이유와 Adobe Sites Optimizer을 통해 고객이 주의가 필요한 페이지를 식별하는 데 어떻게 도움이 되는지 설명합니다.
+콘텐츠가 오래된 이유와 Adobe Sites Optimizer을 통해 고객이 주의가 필요한 페이지를 식별하는 데 어떻게 도움이 되는지 설명합니다.
 
 [곧 출시 예정](aso-in-action/content-freshness-review-and-refresh-your-content.md)
 :::
