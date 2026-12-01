@@ -1,17 +1,17 @@
 ---
-title: 끊어진 백링크 이해 및 해결
-description: 끊어진 백링크가 무엇인지, 중요한 이유 및 ASO에서 권장하는 작업을 검토하는 방법을 알아봅니다.
+title: 'Source의 자동 수정: 최적화 검토 및 적용'
+description: 소스에서의 수정이 의미하는 바를 설명하고 지원되는 영업 기회에 대한 검토 및 적용 프로세스를 시연합니다.
 role: Admin, Leader, User
 level: Beginner, Intermediate
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
-source-wordcount: '120'
+source-wordcount: '131'
 ht-degree: 2%
 ---
-# 끊어진 백링크 이해 및 해결
+# Source의 자동 수정: 최적화 검토 및 적용
 
 [!BADGE 준비 중]{type=Informative tooltip="이 단원은 곧 제공될 예정입니다. 업데이트를 다시 확인하십시오."}
 
@@ -24,8 +24,8 @@ ht-degree: 2%
 
 ## 학습 내용
 
-* 끊어진 백링크가 무엇인지, 중요한 이유 및 ASO에서 권장하는 작업을 검토하는 방법을 알아봅니다.
+* 소스에서의 수정이 의미하는 바를 설명하고 지원되는 영업 기회에 대한 검토 및 적용 프로세스를 시연합니다.
 
-![비디오 준비 중: 끊어진 백링크 이해 및 해결](../assets/coming-soon.png)
+![비디오 준비 중: Source의 자동 수정: 최적화를 검토하고 적용](../assets/coming-soon.png)
 
 자세한 지침 및 요구 사항은 [Sites Optimizer 설명서](../../documentation/overview.md)를 참조하세요.

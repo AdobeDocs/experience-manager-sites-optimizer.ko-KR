@@ -1,17 +1,17 @@
 ---
-title: 'ASO 시작하기: 첫 제품 둘러보기'
-description: 제품 인터페이스를 살펴보고 최적화 기회를 찾고 검토할 수 있는 위치를 확인하십시오.
+title: '끊어진 내부 링크: 탐색 문제 찾기 및 수정'
+description: 끊어진 내부 링크가 탐색에 미치는 영향을 설명하고 Adobe Sites Optimizer에서 이를 검토하고 처리하는 방법을 보여 줍니다.
 role: Admin, Leader, User
 level: Beginner, Intermediate
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
-source-wordcount: '123'
+source-wordcount: '135'
 ht-degree: 2%
 ---
-# ASO 시작하기: 첫 제품 둘러보기
+# 끊어진 내부 링크: 탐색 문제 찾기 및 수정
 
 [!BADGE 준비 중]{type=Informative tooltip="이 단원은 곧 제공될 예정입니다. 업데이트를 다시 확인하십시오."}
 
@@ -24,8 +24,8 @@ ht-degree: 2%
 
 ## 학습 내용
 
-* 제품 인터페이스를 살펴보고 최적화 기회를 찾고 검토할 수 있는 위치를 확인하십시오.
+* 끊어진 내부 링크가 탐색에 미치는 영향을 설명하고 Adobe Sites Optimizer에서 이를 검토하고 처리하는 방법을 보여 줍니다.
 
-![비디오 준비 중: ASO 시작하기: 첫 제품 둘러보기](../assets/coming-soon.png)
+![비디오 준비 중: 끊어진 내부 링크: 탐색 문제 찾기 및 수정](../assets/coming-soon.png)
 
 자세한 지침 및 요구 사항은 [Sites Optimizer 설명서](../../documentation/overview.md)를 참조하세요.

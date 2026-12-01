@@ -1,17 +1,17 @@
 ---
-title: 'Source의 자동 수정: ASO가 웹 사이트의 Source 콘텐츠에서 문제를 해결하는 방법'
-description: 소스에서의 수정이 무엇을 의미하는지 알아보고, 지원되는 영업 기회에 대한 수정 사항을 검토하고 적용하는 방법을 살펴봅니다.
+title: '콘텐츠 새로 고침: 콘텐츠를 검토하고 새로 고칩니다.'
+description: 콘텐츠가 오래된 이유와 Adobe Sites Optimizer을 통해 고객이 주의가 필요한 페이지를 식별하는 데 어떻게 도움이 되는지 설명합니다.
 role: Admin, Leader, User
 level: Beginner, Intermediate
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
-source-wordcount: '147'
+source-wordcount: '132'
 ht-degree: 2%
 ---
-# Source의 자동 수정: ASO가 웹 사이트의 Source 콘텐츠에서 문제를 해결하는 방법
+# 콘텐츠 새로 고침: 콘텐츠를 검토하고 새로 고칩니다.
 
 [!BADGE 준비 중]{type=Informative tooltip="이 단원은 곧 제공될 예정입니다. 업데이트를 다시 확인하십시오."}
 
@@ -24,8 +24,8 @@ ht-degree: 2%
 
 ## 학습 내용
 
-* 소스에서의 수정이 무엇을 의미하는지 알아보고, 지원되는 영업 기회에 대한 수정 사항을 검토하고 적용하는 방법을 살펴봅니다.
+* 콘텐츠가 오래된 이유와 Adobe Sites Optimizer을 통해 고객이 주의가 필요한 페이지를 식별하는 데 어떻게 도움이 되는지 설명합니다.
 
-![비디오 준비 중: Source의 자동 수정: ASO가 웹 사이트의 Source 콘텐츠에서 문제를 해결하는 방법](../assets/coming-soon.png)
+![비디오 준비 중: 콘텐츠 새로 고침: 콘텐츠를 검토하고 새로 고침](../assets/coming-soon.png)
 
 자세한 지침 및 요구 사항은 [Sites Optimizer 설명서](../../documentation/overview.md)를 참조하세요.
