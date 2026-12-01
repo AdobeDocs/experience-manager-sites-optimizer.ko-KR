@@ -124,7 +124,7 @@ H1은 방문자에게 페이지를 소개하고, 제목 태그는 브라우저�
 
 ### 관련 설명서
 
-- [Adobe Sites Optimizer 시작](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
-- [잘못된 또는 누락된 메타데이터 기회](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
+- [Adobe Sites Optimizer 시작](https://experienceleague.adobe.com/ko/docs/experience-manager-sites-optimizer/content/documentation/basics)
+- [잘못된 또는 누락된 메타데이터 기회](https://experienceleague.adobe.com/ko/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
 - [Google에서 제목 링크를 생성하는 방법](https://developers.google.com/search/docs/appearance/title-link)
 - [Google에서 검색 코드 조각을 생성하는 방법](https://developers.google.com/search/docs/appearance/snippet)
