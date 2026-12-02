@@ -2,10 +2,10 @@
 user-guide-title: Adobe Experience Manager Sites Optimizer
 breadcrumb-title: AEM Sites Optimizer
 user-guide-description: 랜딩 페이지에 표시될 사용 안내서에 대한 설명입니다.
-source-git-commit: bde4b829ceb9c97cb6510c2efc0fa2d322135d21
+source-git-commit: a5675957ff4ff7d7097d4c301c991a529fb43010
 workflow-type: tm+mt
-source-wordcount: '145'
-ht-degree: 91%
+source-wordcount: '150'
+ht-degree: 92%
 ---
 
 # Adobe Experience Manager Sites Optimizer {#content}
@@ -55,8 +55,11 @@ ht-degree: 91%
     + 감사{#preflight-audits}
       + [개요](/help/documentation/preflight/audits.md)
       + [감사 결과](/help/documentation/preflight/audit-results.md)
+      + [감사 설정](/help/documentation/preflight/audit-settings.md)
       + 카테고리 감사{#preflight-opportunities}
-        + [접근성](/help/documentation/preflight/opportunities/accessibility.md)
+        + 접근성{#preflight-accessibility}
+          + [개요](/help/documentation/preflight/opportunities/accessibility.md)
+          + [대체 텍스트](/help/documentation/preflight/opportunities/accessibility/alt-text.md)
         + SEO{#preflight-seo}
           + [개요](/help/documentation/preflight/opportunities/seo.md)
           + [메타태그](/help/documentation/preflight/opportunities/seo/metatags.md)
