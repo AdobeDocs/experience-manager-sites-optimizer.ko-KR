@@ -7,9 +7,9 @@ product_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 99cab67b45300bb89cec79e714761e67e19bc2dc
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '1708'
+source-wordcount: '1713'
 ht-degree: 1%
 ---
 # 사용자 권한 관리
@@ -71,7 +71,7 @@ Sites Optimizer에서 사이트에 액세스할 수 있는 사용자와 이를 �
 | 보기 | 아무 것도 변경하지 않고 사이트의 데이터(기회, 제안, 수정 사항, 보고서 및 구성)를 확인합니다. | 모든 변경 사항 |
 | 편집 | 영업 기회와 제안 사항을 만들고 변경합니다(변경 사항). | 변경 사항 게시, 설정 변경 또는 사용자 관리 |
 | 배포 | 수정 사항을 사이트에 실시간으로 게시하고 롤백합니다. | 사용자 관리. |
-| 구성 | 사이트의 설정 및 연결을 변경합니다. | 수정 사항 게시 또는 사용자 관리 |
+| 구성 | [Preflight 감사 설정](./preflight/audit-settings.md)을(를) 포함하여 사이트의 설정 및 연결을 변경합니다. | 수정 사항 게시 또는 사용자 관리 |
 | 사용자 관리 | 다른 구성원의 사이트 액세스 권한을 부여하거나 취소합니다. | 개인이 아직 액세스할 수 없는 사이트 관리 |
 
 >[!NOTE]

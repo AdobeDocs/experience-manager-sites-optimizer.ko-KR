@@ -8,10 +8,10 @@ product_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: c372679073253df686a77daccb6cb548622181f5
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '749'
-ht-degree: 100%
+source-wordcount: '796'
+ht-degree: 94%
 ---
 # Sites Optimizer 설정
 
@@ -153,4 +153,8 @@ POST https://graph.microsoft.com/v1.0/sites/{siteId}/permissions
 4. **사용자에게 알림**&#x200B;을 선택 취소하고 **공유**&#x200B;를 클릭합니다.
 
 공유가 완료되면 대화 상자에서 **연결 유효성 검사**&#x200B;를 클릭한 후 **저장**&#x200B;을 클릭합니다.
+
+## 프리플라이트 설정
+
+**Preflight 설정** 카드는 무시할 링크와 같은 Preflight 감사 설정을 엽니다. **설정 관리**&#x200B;를 선택하여 엽니다. 권한이 있는 경우 한 사이트 또는 조직 전체에 대한 설정을 변경할 수 있습니다. 자세한 내용은 [Preflight 감사 설정](./preflight/audit-settings.md)을 참조하세요.
 
