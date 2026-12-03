@@ -8,7 +8,7 @@ duration: 421
 last-substantial-update: 2026-12-01
 jira: KT-23323
 hide: true
-source-git-commit: fe9e480690b875a6deda9604f1d90850fd3c37a1
+source-git-commit: e89479c4c41b14c5a76a3de855a1a2d788064805
 workflow-type: tm+mt
 source-wordcount: '1764'
 ht-degree: 0%
@@ -23,7 +23,7 @@ ht-degree: 0%
 
 Adobe Sites Optimizer의 **H1 및 Meta 태그** 기회는 페이지의 기본 제목, 제목 태그 및 메타 설명에 대한 개선 사항을 제안합니다. 키워드 연구, 페이지 선택 및 제안된 문구에 대한 확인을 가져와서 모든 변경 사항을 처음부터 초안하는 대신 권장 사항을 검토할 수 있습니다. 편집 또는 승인할 변경 사항을 결정합니다. 콘텐츠 소스를 업데이트하고 라이브 페이지를 게시하는 것은 별도의 단계입니다.
 
-관련 공용 제품 지침을 보려면 [잘못되었거나 누락된 메타데이터 기회](https://experienceleague.adobe.com/ko/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)를 참조하십시오.
+관련 공용 제품 지침을 보려면 [잘못되었거나 누락된 메타데이터 기회](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)를 참조하십시오.
 
 이 문서에서는 함께 제공되는 Adobe Sites Optimizer University 비디오에 설명된 워크플로에 따라 설명합니다.
 
@@ -77,7 +77,7 @@ H1은 방문자에게 페이지를 소개하고, 제목 태그는 브라우저�
 
 각 관련 그룹에 대해 가장 적합한 페이지가 선택됩니다. 이렇게 하면 여러 페이지가 동일한 검색 의도를 위해 경쟁하는 것을 방지할 수 있습니다. 적절한 일치를 할 정보가 충분하지 않은 경우 추천을 연기할 수 있습니다.
 
-![단원의 일치 프로세스에 대한 개념 다이어그램입니다. Semrush 검색 및 키워드 데이터는 유사한 의도의 쿼리 그룹을 알려줍니다. 관련 그룹이 가장 적합한 하나의 페이지에 일치합니다. 권장 사항은 H1, 제목 태그 및 메타 설명에 대해 별도로 평가되므로 모든 태그에 변경이 필요한 것은 아닙니다. 적절한 일치 항목에 대한 정보가 충분하지 않으면 권장 사항이 지연될 수 있습니다.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/fig-1-keywords-to-tags.png)
+![단원의 일치 프로세스에 대한 개념 다이어그램입니다. Semrush 검색 및 키워드 데이터는 유사한 의도의 쿼리 그룹을 알려줍니다. 관련 그룹이 가장 적합한 하나의 페이지에 일치합니다. 권장 사항은 H1, 제목 태그 및 메타 설명에 대해 별도로 평가되므로 모든 태그에 변경이 필요한 것은 아닙니다. 적절한 일치 항목에 대한 정보가 충분하지 않으면 권장 사항이 지연될 수 있습니다.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/fig-1-keywords-to-tags.png){width="66%" align="center"}
 
 *단원은 검색 의도를 적절한 페이지에 연결한 다음 각 태그에 대한 권장 사항을 개별적으로 평가합니다.*
 
@@ -95,13 +95,13 @@ H1은 방문자에게 페이지를 소개하고, 제목 태그는 브라우저�
 
 1. **기존 및 권장 사항 비교** 제안된 텍스트가 페이지의 제목, 제품 및 클레임을 반영하는지 확인합니다. 키워드 일치는 콘텐츠에 맞는 경우에만 유용합니다.
 
-   ![메타 태그 수정 표에는 H1, Meta 제목 및 Meta 설명에 대한 기존 값과 권장 값이 비교됩니다.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-01-recommendations.png)
+   ![메타 태그 수정 표에는 H1, Meta 제목 및 Meta 설명에 대한 기존 값과 권장 값이 비교됩니다.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-01-recommendations.png){align="center"}
 
    *각 권장 사항과 기존 단어를 비교합니다. 05:43에 비디오에서 캡처한 Frescopa Coffee가 예제 데이터를 준비했습니다.*
 
 1. **AI 이유 보기를 엽니다.** 페이지 자체와 함께 설명을 읽으십시오. 그 근거는 그 결정을 뒷받침한다; 그것은 사실 확인을 위한 대체가 아니다.
 
-   ![AI 합리적 팝오버는 제안된 제목으로 인해 Frescopa 이름을 유지하면서 페이지의 포장된 커피 및 커피 팟을 보다 명시적으로 만드는 방법을 설명합니다.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-02-ai-rationale.png)
+   ![AI 합리적 팝오버는 제안된 제목으로 인해 Frescopa 이름을 유지하면서 페이지의 포장된 커피 및 커피 팟을 보다 명시적으로 만드는 방법을 설명합니다.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-02-ai-rationale.png){align="center"}
 
    *단어를 수락하기 전에 페이지와 함께 AI 근거를 읽어 보십시오. 06:01.*&#x200B;에 캡처된 준비된 예제 데이터
 
@@ -109,7 +109,7 @@ H1은 방문자에게 페이지를 소개하고, 제목 태그는 브라우저�
 
 1. **적절한 완료 작업을 선택하십시오.** 다른 곳에서 완료된 변경 내용을 기록하려면 **배포됨으로 표시**&#x200B;만 사용하십시오. 지원되는 연결을 통해 승인된 행을 적용하려면 표시된 워크플로에서 **작성자에게 배포**&#x200B;를 사용합니다.
 
-   ![권장 사항 행 세 개를 선택하고 [작성자에게 배포] 단추를 사용할 수 있습니다. 배너에는 로컬 시뮬레이션 상태가 표시됩니다. 사이트 변경 사항이 없습니다.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-03-deploy-to-author.png)
+   ![권장 사항 행 세 개를 선택하고 [작성자에게 배포] 단추를 사용할 수 있습니다. 배너에는 로컬 시뮬레이션 상태가 표시됩니다. 사이트 변경 사항이 없습니다.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-03-deploy-to-author.png){align="center"}
 
    *작성자에게 배포를 사용하기 전에 검토한 행을 선택합니다. 06:21:에서 캡처한 준비된 예제 데이터를 사용한 로컬 시뮬레이션은 사이트 변경이 발생하지 않았습니다. 원본을 업데이트해도 페이지가 게시되지 않습니다.*
 
@@ -137,12 +137,12 @@ Adobe Sites Optimizer은 메타데이터 문제 감지, 추천 단어 및 사람
 
 ### 잘못된 또는 누락된 메타데이터 기회
 
-Adobe의 [잘못되거나 누락된 메타데이터 기회](https://experienceleague.adobe.com/ko/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata) 설명서는 메타데이터 문제 식별, 제안 값 생성, AI 근거 보기 및 제안 편집 등에 대해 설명합니다. H1 및 Meta 태그 비디오는 녹화된 인터페이스에서 검토 프로세스를 보여 줍니다. 변경 사항을 적용하기 전에 자신의 사이트에 대한 현재 연결 요구 사항, 권한 및 배포 지침을 확인하십시오.
+Adobe의 [잘못되거나 누락된 메타데이터 기회](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata) 설명서는 메타데이터 문제 식별, 제안 값 생성, AI 근거 보기 및 제안 편집 등에 대해 설명합니다. H1 및 Meta 태그 비디오는 녹화된 인터페이스에서 검토 프로세스를 보여 줍니다. 변경 사항을 적용하기 전에 자신의 사이트에 대한 현재 연결 요구 사항, 권한 및 배포 지침을 확인하십시오.
 
 ## 관련 설명서
 
-* [Adobe Sites Optimizer 시작](https://experienceleague.adobe.com/ko/docs/experience-manager-sites-optimizer/content/documentation/basics)
-* [잘못된 또는 누락된 메타데이터 기회](https://experienceleague.adobe.com/ko/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
+* [Adobe Sites Optimizer 시작](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
+* [잘못된 또는 누락된 메타데이터 기회](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
 * [Google에서 제목 링크를 생성하는 방법](https://developers.google.com/search/docs/appearance/title-link)
 * [Google에서 검색 코드 조각을 생성하는 방법](https://developers.google.com/search/docs/appearance/snippet)
 
