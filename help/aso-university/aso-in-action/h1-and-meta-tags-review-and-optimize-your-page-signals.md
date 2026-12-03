@@ -23,7 +23,7 @@ ht-degree: 0%
 
 Adobe Sites Optimizer의 **H1 및 Meta 태그** 기회는 페이지의 기본 제목, 제목 태그 및 메타 설명에 대한 개선 사항을 제안합니다. 키워드 연구, 페이지 선택 및 제안된 문구에 대한 확인을 가져와서 모든 변경 사항을 처음부터 초안하는 대신 권장 사항을 검토할 수 있습니다. 편집 또는 승인할 변경 사항을 결정합니다. 콘텐츠 소스를 업데이트하고 라이브 페이지를 게시하는 것은 별도의 단계입니다.
 
-관련 공용 제품 지침을 보려면 [잘못되었거나 누락된 메타데이터 기회](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)를 참조하십시오.
+관련 공용 제품 지침을 보려면 [잘못되었거나 누락된 메타데이터 기회](https://experienceleague.adobe.com/ko/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)를 참조하십시오.
 
 이 문서에서는 함께 제공되는 Adobe Sites Optimizer University 비디오에 설명된 워크플로에 따라 설명합니다.
 
@@ -137,12 +137,12 @@ Adobe Sites Optimizer은 메타데이터 문제 감지, 추천 단어 및 사람
 
 ### 잘못된 또는 누락된 메타데이터 기회
 
-Adobe의 [잘못되거나 누락된 메타데이터 기회](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata) 설명서는 메타데이터 문제 식별, 제안 값 생성, AI 근거 보기 및 제안 편집 등에 대해 설명합니다. H1 및 Meta 태그 비디오는 녹화된 인터페이스에서 검토 프로세스를 보여 줍니다. 변경 사항을 적용하기 전에 자신의 사이트에 대한 현재 연결 요구 사항, 권한 및 배포 지침을 확인하십시오.
+Adobe의 [잘못되거나 누락된 메타데이터 기회](https://experienceleague.adobe.com/ko/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata) 설명서는 메타데이터 문제 식별, 제안 값 생성, AI 근거 보기 및 제안 편집 등에 대해 설명합니다. H1 및 Meta 태그 비디오는 녹화된 인터페이스에서 검토 프로세스를 보여 줍니다. 변경 사항을 적용하기 전에 자신의 사이트에 대한 현재 연결 요구 사항, 권한 및 배포 지침을 확인하십시오.
 
 ## 관련 설명서
 
-* [Adobe Sites Optimizer 시작](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
-* [잘못된 또는 누락된 메타데이터 기회](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
+* [Adobe Sites Optimizer 시작](https://experienceleague.adobe.com/ko/docs/experience-manager-sites-optimizer/content/documentation/basics)
+* [잘못된 또는 누락된 메타데이터 기회](https://experienceleague.adobe.com/ko/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
 * [Google에서 제목 링크를 생성하는 방법](https://developers.google.com/search/docs/appearance/title-link)
 * [Google에서 검색 코드 조각을 생성하는 방법](https://developers.google.com/search/docs/appearance/snippet)
 
