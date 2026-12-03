@@ -4,9 +4,9 @@ description: 페이지에서 Preflight 감사를 시작하는 방법을 알아�
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: 59c097682899889aa2a5d76333f80cc58e28ff1e
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '469'
+source-wordcount: '461'
 ht-degree: 17%
 ---
 
@@ -20,7 +20,7 @@ Preflight는 페이지를 감사하여 게시하기 전에 콘텐츠를 향상�
 
 1. [작성 환경](./access-preflight.md)(범용 편집기, 문서 기반 작성 또는 AEM Sites 페이지 편집기)에서 감사할 페이지를 엽니다.
 1. [Preflight 패널](./access-preflight.md)을 엽니다. **성능 준비 감사 실행** 랜딩 화면으로 Preflight가 열립니다.
-1. 필요한 경우 **설정**(톱니바퀴 아이콘)을 열어 내부 링크 감사에 사이트 탐색 링크를 포함하십시오. 이 설정은 기본적으로 꺼져 있으며 범용 편집기에서 사용할 수 없습니다. 사용자의 환경에 따라 **설정**&#x200B;이 헤더 또는 **추가 작업**(**...**)에 나타납니다. [사이트 탐색 링크 포함](./opportunities/seo/internal-links.md#include-site-navigation-links)을 참조하세요.
+1. 필요한 경우 **옵션**(슬라이더 아이콘)을 열어 내부 링크 감사에 사이트 탐색 링크를 포함하십시오. 이 설정은 기본적으로 꺼져 있습니다. 사용자의 환경에 따라 **옵션**&#x200B;이(가) 헤더 또는 **추가 작업**(**...**)에 나타납니다. [사이트 탐색 링크 포함](./opportunities/seo/internal-links.md#include-site-navigation-links)을 참조하세요.
 1. **페이지 분석**&#x200B;을 선택합니다. Preflight는 현재 페이지에서 모든 감사를 실행하고 결과 대시보드를 엽니다. 이 대시보드에는 전달된 감사의 비율과 찾은 기회가 범주별로 그룹화되어 표시됩니다.
 
 미리 보기 결과를 이해하고 최적화 기회를 식별하려면 [Preflight의 결과 감사](./audit-results.md)를 참조하십시오.
