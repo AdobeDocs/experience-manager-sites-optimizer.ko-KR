@@ -17,7 +17,7 @@ ht-degree: 0%
 
 **Angel Wu**, SEO/GEO 콘텐츠 전략가
 
->[!VIDEO](https://video.tv.adobe.com/v/3508901/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3508906/?captions=kor&learn=on){transcript=true}
 
 단원을 시청한 다음 아래 문서를 사용하여 워크플로를 검토하십시오. 이 연습에서는 준비된 Frescopa Coffee 예제 데이터와 로컬로 시뮬레이션된 배포를 사용합니다.
 
