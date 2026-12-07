@@ -2,9 +2,9 @@
 user-guide-title: Adobe Sites Optimizer 대학교
 user-guide-description: Sites Optimizer 대학 학습 허브
 hide: true
-source-git-commit: 8423651f28742ea9a9e0d70901e7c47d50a1acc2
+source-git-commit: 99ccecc04e1f8e3d78062363c17a97ee7835d12e
 workflow-type: tm+mt
-source-wordcount: '56'
+source-wordcount: '74'
 ht-degree: 1%
 ---
 
@@ -12,7 +12,10 @@ ht-degree: 1%
 
 + [개요](overview.md)
 + 뉴스 및 인사이트 {#news-and-insights}
-  + [개인 AI 에이전트란 무엇입니까? (준비 중)](news-and-insights/what-is-a-personal-ai-agent.md)
+  + [개인 AI 에이전트란 무엇입니까?](news-and-insights/what-is-a-personal-ai-agent.md)
+  + [개인 AI 에이전트를 위해 웹 사이트를 최적화하는 방법은 무엇입니까?](news-and-insights/how-to-optimize-websites-for-personal-ai-agents.md)
+  + [파피란 무엇일까요?](news-and-insights/what-is-poppy-the-personal-agent-protocol.md)
+  + [WebMCP란?](news-and-insights/what-is-webmcp.md)
 + Adobe Sites Optimizer 작동 중 {#aso-in-action}
   + [Source의 자동 수정(준비 중)](aso-in-action/autofix-at-source-review-and-apply-your-optimizations.md)
   + [끊어진 내부 링크(준비 중)](aso-in-action/broken-internal-links-find-and-fix-navigation-issues.md)
