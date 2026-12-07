@@ -143,7 +143,7 @@ AEM Sites Optimizer은 웹 콘텐츠 접근성 지침(WCAG)을 기반으로 사�
 
 ### 접근성 문제 기회
 
-[접근성 문제 기회](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)에는 WCAG 지침, 사용자에게 미치는 영향, 실패한 요소 및 페이지에 표시되는 위치가 각각 나열되어 있습니다. AI가 생성한 제안이 **문제 해결 방법**&#x200B;에 나타납니다. 수정 사항을 배포하려면 Sites Optimizer Ultimate이 자동으로 필요합니다. 그렇지 않으면 **승인 요청**&#x200B;이(가) AEM 사이트 관리자에게 알립니다. 변경 사항을 적용하기 전에 사이트의 요구 사항에 대해 현재 설명서를 확인하십시오.
+[접근성 문제 기회](https://experienceleague.adobe.com/ko/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)에는 WCAG 지침, 사용자에게 미치는 영향, 실패한 요소 및 페이지에 표시되는 위치가 각각 나열되어 있습니다. AI가 생성한 제안이 **문제 해결 방법**&#x200B;에 나타납니다. 수정 사항을 배포하려면 Sites Optimizer Ultimate이 자동으로 필요합니다. 그렇지 않으면 **승인 요청**&#x200B;이(가) AEM 사이트 관리자에게 알립니다. 변경 사항을 적용하기 전에 사이트의 요구 사항에 대해 현재 설명서를 확인하십시오.
 
 ## 자주 묻는 질문 {#faq}
 
@@ -157,8 +157,8 @@ AEM Sites Optimizer은 웹 콘텐츠 접근성 지침(WCAG)을 기반으로 사�
 
 ## 관련 설명서 {#related-documentation}
 
-* [AEM Sites Optimizer 시작하기](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
-* [접근성 문제 기회](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
+* [AEM Sites Optimizer 시작하기](https://experienceleague.adobe.com/ko/docs/experience-manager-sites-optimizer/content/documentation/basics)
+* [접근성 문제 기회](https://experienceleague.adobe.com/ko/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
 * [웹 콘텐츠 접근성 지침(WCAG) 2.1](https://www.w3.org/TR/WCAG21/)
 * [OpenAI 개발자 설명서: 에이전트 액세스](https://developers.openai.com/commerce/agent-access)
 * [파피란 무엇일까요?](what-is-poppy-the-personal-agent-protocol.md)

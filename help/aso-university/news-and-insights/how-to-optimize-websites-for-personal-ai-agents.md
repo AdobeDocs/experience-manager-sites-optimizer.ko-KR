@@ -145,7 +145,7 @@ AEM Sites Optimizer은 접근성 문제 해결부터 개인 에이전트용 사�
 
 ### 접근성 문제 기회
 
-[접근성 문제 기회](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)에서 사이트 전체의 접근성 문제를 찾아 WCAG(Web Content Accessibility Guidelines)에 매핑합니다. 각 문제에 대해 지침, 사용자, 실패한 요소에 미치는 영향 및 페이지에 나타나는 위치를 **문제를 해결하는 방법**&#x200B;에서 AI가 생성한 제안 사항과 함께 보여줍니다. 수정 사항을 배포하려면 Sites Optimizer Ultimate이 자동으로 필요합니다. 그렇지 않으면 **승인 요청**&#x200B;에서 AEM 사이트 관리자에게 수정 내용에 대한 세부 정보를 이메일로 보냅니다.
+[접근성 문제 기회](https://experienceleague.adobe.com/ko/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)에서 사이트 전체의 접근성 문제를 찾아 WCAG(Web Content Accessibility Guidelines)에 매핑합니다. 각 문제에 대해 지침, 사용자, 실패한 요소에 미치는 영향 및 페이지에 나타나는 위치를 **문제를 해결하는 방법**&#x200B;에서 AI가 생성한 제안 사항과 함께 보여줍니다. 수정 사항을 배포하려면 Sites Optimizer Ultimate이 자동으로 필요합니다. 그렇지 않으면 **승인 요청**&#x200B;에서 AEM 사이트 관리자에게 수정 내용에 대한 세부 정보를 이메일로 보냅니다.
 
 ### 개인 에이전트 최적화(베타)
 
@@ -169,8 +169,8 @@ AEM Sites Optimizer은 접근성 문제 해결부터 개인 에이전트용 사�
 
 ## 관련 설명서 {#related-documentation}
 
-* [AEM Sites Optimizer 시작하기](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
-* [접근성 문제 기회](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
+* [AEM Sites Optimizer 시작하기](https://experienceleague.adobe.com/ko/docs/experience-manager-sites-optimizer/content/documentation/basics)
+* [접근성 문제 기회](https://experienceleague.adobe.com/ko/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
 * [웹 콘텐츠 접근성 지침(WCAG) 2.1](https://www.w3.org/TR/WCAG21/)
 * [OpenAI 개발자 설명서: 에이전트 액세스](https://developers.openai.com/commerce/agent-access)
 * [Cloudflare changelog: AI 트래픽 관리를 위한 새로운 옵션](https://developers.cloudflare.com/changelog/post/2026-07-01-ai-traffic-options/)

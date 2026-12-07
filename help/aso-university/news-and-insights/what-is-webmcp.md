@@ -218,7 +218,7 @@ api를 확인하는 것은 아무 작업도 하지 않습니다. 휴먼 인터�
 * [WebMCP 설명자, W3C 웹 머신 러닝 커뮤니티 그룹](https://github.com/webmachinelearning/webmcp)
 * [WebMCP, 개발자용 Chrome](https://developer.chrome.com/docs/ai/webmcp)
 * [사이트 도구, ChatGPT 학습](https://learn.chatgpt.com/docs/webmcp)
-* [접근성 문제 기회, AEM Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
+* [접근성 문제 기회, AEM Sites Optimizer](https://experienceleague.adobe.com/ko/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
 
 ## 작성자 정보
 
