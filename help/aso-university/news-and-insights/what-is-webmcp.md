@@ -16,7 +16,7 @@ ht-degree: 0%
 
 **Quentin Yacoub**, SEO/GEO 전문가
 
->[!VIDEO](https://video.tv.adobe.com/v/3509194/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3509209/?captions=kor&learn=on&enablevpops)
 
 WebMCP는 웹 페이지가 개인 에이전트가 직접 호출할 수 있는 도구를 대신 게시할 수 있도록 하는 제안된 웹 표준입니다.
 사용자가 의도한 방식으로 페이지 클릭. W3C 웹 머신 러닝 커뮤니티에서 인큐베이션 중입니다

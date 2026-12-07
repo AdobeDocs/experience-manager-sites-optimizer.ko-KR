@@ -17,7 +17,7 @@ ht-degree: 1%
 
 **Quentin Yacoub**, SEO/GEO 전문가
 
->[!VIDEO](https://video.tv.adobe.com/v/3509201/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3509218/?captions=kor&learn=on&enablevpops)
 
 개인 AI 에이전트는 개인의 목표를 가져와 웹에서 완료하는 AI 도우미입니다. 자체 브라우저를 사용하여 양식을 검색, 클릭 및 채우며 사용자가 앱을 닫은 후에도 계속 작동합니다. 질문에 답하기 위해 페이지를 읽어주는 챗봇과 달리 상담원은 사이트를 운영하므로 활용할 수 있는 인터페이스가 필요하다. 페이지에 액세스할 수 있도록 하는 것이 가장 실용적인 준비 방법이며 동일한 수정 사항이 도움이 됩니다.
 

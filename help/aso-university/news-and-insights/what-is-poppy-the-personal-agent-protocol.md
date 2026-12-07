@@ -16,7 +16,7 @@ ht-degree: 0%
 
 **Quentin Yacoub**, SEO/GEO 전문가
 
->[!VIDEO](https://video.tv.adobe.com/v/3509193/?learn=on&enablevpops){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3509199/?captions=kor&learn=on&enablevpops){transcript=true}
 
 개인 에이전트 프로토콜의 약자인 Poppy는 개인 에이전트의 작동 방식에 대한 Meta 및 시에라의 개방형 표준입니다
 한 사람을 대신하여 비즈니스를 수행하는 경우. 기업은 `/.well-known/poppy.json`에 하나의 파일 poppy.json을 게시합니다.
