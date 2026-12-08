@@ -5,9 +5,9 @@ badgePreflightSEO: label="Preflight - SEO" type="Caution" url="./seo.md" tooltip
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
+source-git-commit: 4167e388698daeb09a6303b94f8fef3466c342c0
 workflow-type: tm+mt
-source-wordcount: '228'
+source-wordcount: '244'
 ht-degree: 0%
 ---
 # Preflight - SEO 감사
@@ -27,5 +27,6 @@ SEO 카테고리에는 다음 감사가 포함됩니다.
 * [표준](./seo/canonical.md) - 페이지의 표준 링크를 검토합니다.
 * [본문 크기](./seo/body-size.md) - 페이지의 본문 내용을 검토합니다.
 * [Lorem ipsum](./seo/lorem-ipsum.md) - 콘텐츠에 남아 있는 자리 표시자 텍스트를 검색합니다.
+* [용어 검색](./seo/term-search.md): 조직 또는 사이트에 대해 구성된 단어 및 구를 찾고, 권장 대체 항목을 선택합니다.
 
 이러한 감사 중 일부에는 무시할 링크와 같이, 사이트에 대해 변경할 수 있는 설정이 있습니다. [Preflight 감사 설정](../audit-settings.md)을 참조하세요.

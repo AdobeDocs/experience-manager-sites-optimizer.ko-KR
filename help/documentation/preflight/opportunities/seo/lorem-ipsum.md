@@ -5,14 +5,18 @@ badgePreflightSEO: label="Preflight - SEO" type="Caution" url="../seo.md" toolti
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: 659419fa2eb570b4e1fedf87c35c5c60c46ffc8a
+source-git-commit: 4167e388698daeb09a6303b94f8fef3466c342c0
 workflow-type: tm+mt
-source-wordcount: '375'
+source-wordcount: '448'
 ht-degree: 1%
 ---
 # Preflight - Lorem ipsum 감사
 
 **Lorem ipsum** 감사에서 페이지 콘텐츠에 남아 있는 자리 표시자 텍스트를 감지했습니다.
+
+>[!NOTE]
+>
+>Lorem ipsum 감사를 더 이상 사용하지 않습니다. 대신 [용어 검색 감사](./term-search.md)를 사용하십시오. 사용 전에 사이트에 대해 용어 검색을 활성화해야 합니다. `lorem ipsum`을(를) 검색어로 구성하여 이 자리 표시자 구를 계속 확인합니다. 두 감사가 모두 활성화되어 있는 동안에는 Lorem ipsum 감사가 제거될 때까지 **Lorem ipsum** 및 **용어 검색**&#x200B;에서 일치하는 각 위치가 보고됩니다.
 
 ## 왜 중요한가
 
@@ -37,7 +41,7 @@ ht-degree: 1%
 
 ## 알려진 제한 사항
 
-* **&quot;lorem ipsum&quot;:** &quot;TBD&quot; 또는 &quot;lorem ipsum&quot;이 없는 다른 라틴어 채우기 단어와 같은 다른 자리 표시자 텍스트만 검색되지 않습니다.
+* **&quot;lorem ipsum&quot;:** &quot;TBD&quot; 또는 &quot;lorem ipsum&quot;이 없는 다른 라틴어 채우기 단어와 같은 다른 자리 표시자 텍스트만 검색되지 않습니다. 구성된 단어와 구를 확인하려면 [용어 검색 감사](./term-search.md)를 사용하세요.
 * **페이지의 강조 표시:**&#x200B;은(는) 페이지에 표시되지 않으므로 페이지 제목이나 메타데이터에 사용할 수 없습니다. **Details** 및 **Element** 상자를 사용하여 텍스트를 찾습니다.
 
 ## 해결 방법
