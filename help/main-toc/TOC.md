@@ -2,9 +2,9 @@
 user-guide-title: Adobe Experience Manager Sites Optimizer
 breadcrumb-title: AEM Sites Optimizer
 user-guide-description: 랜딩 페이지에 표시될 사용 안내서에 대한 설명입니다.
-source-git-commit: a5675957ff4ff7d7097d4c301c991a529fb43010
+source-git-commit: d6cc75602d87ab6dd48ec623ba85b8f0cfe7da2a
 workflow-type: tm+mt
-source-wordcount: '150'
+source-wordcount: '169'
 ht-degree: 92%
 ---
 
@@ -60,6 +60,13 @@ ht-degree: 92%
         + 접근성{#preflight-accessibility}
           + [개요](/help/documentation/preflight/opportunities/accessibility.md)
           + [대체 텍스트](/help/documentation/preflight/opportunities/accessibility/alt-text.md)
+          + [ARIA 레이블](/help/documentation/preflight/opportunities/accessibility/aria-labels.md)
+          + [색상 대비](/help/documentation/preflight/opportunities/accessibility/color-contrast.md)
+          + [키보드 액세스](/help/documentation/preflight/opportunities/accessibility/keyboard-access.md)
+          + [페이지 언어 및 제목](/help/documentation/preflight/opportunities/accessibility/page-language-and-title.md)
+          + [데이터 표](/help/documentation/preflight/opportunities/accessibility/data-tables.md)
+          + [미디어 및 모션](/help/documentation/preflight/opportunities/accessibility/media-and-motion.md)
+          + [간격 및 타깃 크기](/help/documentation/preflight/opportunities/accessibility/spacing-and-target-size.md)
         + SEO{#preflight-seo}
           + [개요](/help/documentation/preflight/opportunities/seo.md)
           + [메타태그](/help/documentation/preflight/opportunities/seo/metatags.md)
