@@ -1,10 +1,10 @@
 ---
 title: Adobe Sites Optimizer 대학교
 description: Sites Optimizer University를 통해 웹 사이트 최적화 및 SEO 핵심 사항과 Adobe Experience Manager Sites Optimizer 기회에 대한 조치 방법을 알아보십시오.
-source-git-commit: 99ccecc04e1f8e3d78062363c17a97ee7835d12e
+source-git-commit: 9724d0afbf496fe1c98dd1f73e10f6be5e889adf
 workflow-type: tm+mt
-source-wordcount: '513'
-ht-degree: 2%
+source-wordcount: '517'
+ht-degree: 3%
 ---
 
 # Adobe Sites Optimizer 대학교
@@ -27,7 +27,7 @@ Sites Optimizer 기회를 이해하고 제품을 자신 있게 사용할 수 있
 
 개인 AI 에이전트가 웹 사이트와 상호 작용하는 방법 및 방문을 준비하는 방법에 대해 알아봅니다.
 
-[시청하기](news-and-insights/what-is-a-personal-ai-agent.md)
+[곧 출시 예정](news-and-insights/what-is-a-personal-ai-agent.md)
 :::
 :::card
 ![개인 에이전트 최적화 준비 대시보드](news-and-insights/assets/how-to-optimize-websites-for-personal-ai-agents/how-to-optimize-websites-for-personal-ai-agents-01-pao-readiness.png)
@@ -36,7 +36,7 @@ Sites Optimizer 기회를 이해하고 제품을 자신 있게 사용할 수 있
 
 에이전트가 사이트에 액세스하고, 읽고, 사용하며, 작업을 완료할 수 있는지 테스트하는 방법을 알아봅니다.
 
-[읽기](news-and-insights/how-to-optimize-websites-for-personal-ai-agents.md)
+[곧 출시 예정](news-and-insights/how-to-optimize-websites-for-personal-ai-agents.md)
 :::
 :::card
 ![Poppy란 무엇입니까? Personal Agent Protocol입니다.](https://images-tv.adobe.com/mpcv3/14178/3509193/d8195c30-94b5-4070-859b-b9dda5515d1d/0d6e1a65a80a4641bf87e9b6b46e72e8_1796408409-1920x1080.jpg)
@@ -45,7 +45,7 @@ Sites Optimizer 기회를 이해하고 제품을 자신 있게 사용할 수 있
 
 비즈니스가 개인 AI 에이전트와 작업하는 방법과 고객이 액세스를 제어하는 방법에 대해 알아봅니다.
 
-[시청하기](news-and-insights/what-is-poppy-the-personal-agent-protocol.md)
+[곧 출시 예정](news-and-insights/what-is-poppy-the-personal-agent-protocol.md)
 :::
 :::card
 ![WebMCP란](https://images-tv.adobe.com/mpcv3/14179/3509194/d8195c30-94b5-4070-859b-b9dda5515d1d/66bc7d2d6ac04901b51c0edf1769e5ef_1796409240-1920x1080.jpg)
@@ -54,7 +54,7 @@ WebMCP란?
 
 웹 사이트에서 에이전트가 브라우저에서 사용할 도구를 표시하는 방법에 대해 알아봅니다.
 
-[시청하기](news-and-insights/what-is-webmcp.md)
+[곧 출시 예정](news-and-insights/what-is-webmcp.md)
 :::
 ::::
 
